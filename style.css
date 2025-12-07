@@ -1,0 +1,187 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #1a1a1a;
+  margin: 0;
+  padding: 0;
+  color: #eee;
+  transition: background 0.5s;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(900px, 90%);
+  margin: 40px auto;
+  padding-bottom: 60px;
+}
+
+/* === Анімований градієнт хедеру === */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.header {
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #ff82e1, #b57bff, #6bafff);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 40px;
+}
+
+/* === Карточки та блоки === */
+.block {
+  background: #2a2a2a;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px 0;
+  border: 1px solid #444;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.block:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.8);
+}
+
+/* === Профільний блок === */
+.profile-block {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: url("images/avatar.jpg") center/cover no-repeat;
+  border: 4px solid #ff82e1;
+  flex-shrink: 0;
+}
+
+.profile-text {
+  flex: 1;
+}
+
+.profile-text h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #fff;
+}
+
+.profile-text p {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #ddd;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  font-size: 24px;
+  margin-right: 12px;
+  color: #ff9ff3;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #b57bff;
+}
+
+/* === Галерея “вайб” === */
+.gallery-block h2 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.gallery-item {
+  padding-top: 100%; /* квадрат */
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  border: 2px solid #444;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 130, 225, 0.6);
+}
+
+/* === Текстовий блок === */
+.text-block h2 {
+  margin-top: 0;
+  font-size: 26px;
+  color: #fff;
+}
+
+.text-block p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ddd;
+}
+
+/* === Карточки хобі / мрії === */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 220px;
+  background: #343434;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #555;
+  text-align: center;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #ffb3ff;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 15px;
+}
+
+.card:hover {
+  background: #3f2b4a;
+  transform: translateY(-5px);
+}
+
+/* === Футер === */
+.footer {
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+  background: #1e1e1e;
+  color: #777;
+  font-size: 14px;
+}
